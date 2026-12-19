@@ -6,7 +6,7 @@ package Log::Fmt;
 use experimental 'postderef'; # Not dangerous.  Is accepted without changed.
 
 use Encode ();
-use Params::Util qw(_ARRAY0 _HASH0 _CODELIKE);
+use Params::SomeUtil qw(_ARRAY0 _HASH0 _CODELIKE);
 use Scalar::Util qw(refaddr);
 use String::Flogger ();
 

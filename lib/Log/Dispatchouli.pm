@@ -10,7 +10,7 @@ use Carp ();
 use File::Spec ();
 use Log::Dispatch;
 use Log::Fmt ();
-use Params::Util qw(_ARRAY0 _HASH0 _CODELIKE);
+use Params::SomeUtil qw(_ARRAY0 _HASH0 _CODELIKE);
 use Scalar::Util qw(blessed weaken);
 use String::Flogger;
 use Try::Tiny 0.04;

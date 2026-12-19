@@ -1,6 +1,9 @@
 Revision history for {{$dist->name}}
 
 {{$NEXT}}
+        - switch from Params::Util to Params::SomeUtil, whose XS _ARRAY0 and
+          _HASH0 correctly reject blessed references; objects are now
+          stringified by Log::Fmt instead of having their guts logged
 
 3.101     2026-04-13 13:31:24-04:00 America/New_York
         - fix auto-using of Log::Fmt::XS, which was straight up broken
