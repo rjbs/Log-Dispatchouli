@@ -7,7 +7,7 @@ package Log::Dispatchouli::Proxy;
 use experimental 'postderef', 'signatures';
 
 use Log::Fmt ();
-use Params::Util qw(_ARRAY0 _HASH0);
+use Params::SomeUtil qw(_ARRAY0 _HASH0);
 
 =head1 DESCRIPTION
 
